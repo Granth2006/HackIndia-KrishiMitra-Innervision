@@ -14,6 +14,8 @@ try:
     from reportlab.lib.pagesizes import letter
     from reportlab.pdfbase import pdfmetrics
     from reportlab.pdfbase.ttfonts import TTFont
+import utils.transport
+import utils.session
     PDF_LIB_AVAILABLE = True
 except ImportError:
     print("Error: reportlab module not found. Please install it using 'pip install reportlab'.")

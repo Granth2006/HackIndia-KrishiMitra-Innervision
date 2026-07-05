@@ -27,6 +27,8 @@ from dotenv import load_dotenv
 from api.routes import router
 from services.prediction_service import predictor
 
+import utils.transport
+import utils.session
 # ─── Load environment variables ──────────────────────────────────────
 load_dotenv()
 
